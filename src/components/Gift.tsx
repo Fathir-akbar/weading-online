@@ -79,10 +79,21 @@ export function Gift() {
         <Reveal delay={0.15} className="mt-4">
           <div className="flex items-start gap-4 border border-ink/20 bg-cream p-5">
             <MapPinIcon className="mt-1 h-5 w-5 shrink-0 text-gold" />
-            <div>
+            <div className="min-w-0 flex-1">
               <p className="eyebrow text-gold">{gift.address.label}</p>
               <p className="mt-2 font-serif text-xl">{gift.address.name}</p>
               <p className="mt-1 text-sm leading-relaxed text-ink/90">{gift.address.detail}</p>
+              {gift.address.mapsUrl && (
+                <a
+                  href={gift.address.mapsUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-4 inline-flex items-center justify-center gap-2 rounded-full bg-moss px-4 py-2.5 text-[0.62rem] uppercase tracking-[0.18em] text-cream transition-colors hover:bg-moss-dark"
+                >
+                  <MapPinIcon className="h-3.5 w-3.5" />
+                  Lihat Lokasi
+                </a>
+              )}
             </div>
           </div>
         </Reveal>

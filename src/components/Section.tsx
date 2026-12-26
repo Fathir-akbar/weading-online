@@ -1,6 +1,8 @@
 import { motion } from 'framer-motion'
 import type { ReactNode } from 'react'
 
+import { FloralMotif } from './FloralMotif'
+
 export const ease: [number, number, number, number] = [0.22, 1, 0.36, 1]
 
 export function Reveal({
@@ -45,8 +47,9 @@ export function Section({
   }
 
   return (
-    <section id={id} className={`relative px-6 py-20 sm:py-28 ${tones[tone]} ${className}`}>
-      <div className="mx-auto w-full max-w-3xl">{children}</div>
+    <section id={id} className={`relative overflow-hidden px-6 py-20 sm:py-28 ${tones[tone]} ${className}`}>
+      <FloralMotif className="text-gold opacity-[0.07]" />
+      <div className="relative z-10 mx-auto w-full max-w-3xl">{children}</div>
     </section>
   )
 }

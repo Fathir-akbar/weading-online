@@ -125,14 +125,15 @@ export const wedding = {
         color: '#1B3A6B',
       },
     ],
-    address: {
+        address: {
       label: 'Kirim Kado',
       name: 'Farras & April',
-      detail: '',
+      detail: 'Alamat pengiriman kado dapat dibuka melalui tautan Google Maps berikut.',
+      mapsUrl: 'https://maps.app.goo.gl/z1byecur4apSQ1RU7',
     },
   },
-  // Taruh file musik di public/audio/wedding.mp3. Kalau tidak ada, tombol musik otomatis disembunyikan.
-  audio: '/audio/wedding.mp3',
+    // Musik latar dari folder public/music.
+  audio: '/music/Kembang%20Perawan_spotdown.org.mp3',
   credit: 'Made with love',
 }
 

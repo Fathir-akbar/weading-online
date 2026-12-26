@@ -9,6 +9,7 @@ function Person({
   mother,
   instagram,
   photo,
+  photoPosition = '50% 50%',
   delay,
 }: {
   order: string
@@ -17,6 +18,7 @@ function Person({
   mother: string
   instagram: string
   photo: string
+  photoPosition?: string
   delay: number
 }) {
   return (
@@ -28,6 +30,7 @@ function Person({
             src={photo}
             alt={fullName}
             loading="lazy"
+            style={{ objectPosition: photoPosition }}
             className="photo-tone h-full w-full object-cover transition-transform duration-700 hover:scale-105"
           />
         </div>
@@ -71,6 +74,7 @@ export function Couple() {
           mother={groom.mother}
           instagram={groom.instagram}
           photo={groom.photo}
+          photoPosition="50% 15%"
           delay={0}
         />
         <Person

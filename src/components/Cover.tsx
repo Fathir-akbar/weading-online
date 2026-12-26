@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import { wedding } from '../data/wedding'
+import { FloralMotif } from './FloralMotif'
 import { ease, Ornament } from './Section'
 
 export function Cover({ guestName, onOpen }: { guestName: string; onOpen: () => void }) {
@@ -17,6 +18,7 @@ export function Cover({ guestName, onOpen }: { guestName: string; onOpen: () => 
         className="photo-tone pointer-events-none absolute inset-0 h-full w-full scale-110 object-cover object-[50%_35%] opacity-20 blur-3xl"
       />
       <div className="absolute inset-0 bg-gradient-to-b from-cream/90 via-cream/80 to-sand/90" />
+      <FloralMotif className="text-gold opacity-[0.08]" />
       <div className="pointer-events-none absolute inset-3 border border-gold/35 sm:inset-5" />
 
       <div className="relative z-10 flex w-full max-w-md flex-col items-center text-center">
