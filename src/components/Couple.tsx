@@ -32,8 +32,8 @@ function Person({
           />
         </div>
       </div>
-      <p className="eyebrow mt-8 text-gold">{order}</p>
-      <h3 className="mt-3 font-serif text-3xl font-light">{fullName}</h3>
+      <h3 className="mt-8 font-serif text-3xl font-light">{fullName}</h3>
+      <p className="eyebrow mt-3 text-gold">{order}</p>
       <p className="mt-4 text-sm leading-relaxed text-ink/90">
         {father}
         <br />
