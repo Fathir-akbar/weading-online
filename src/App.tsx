@@ -27,28 +27,36 @@ export default function App() {
 
   function open() {
     window.scrollTo({ top: 0 })
+    const audio = document.querySelector('audio')
+    if (audio) {
+      audio.volume = 0.45
+      void audio.play().catch(() => {})
+    }
     setOpened(true)
   }
 
-  if (!opened) {
-    return <Cover guestName={guestName} onOpen={open} />
-  }
-
   return (
-    <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.8 }}>
-      <main id="home">
-        <Opening guestName={guestName} />
-        <Couple />
-        <SaveTheDate />
-        <Events />
-        <Story />
-        <Gallery />
-        <Gift />
-        <Closing />
-      </main>
+    <>
+      {!opened ? <Cover guestName={guestName} onOpen={open} /> : null}
 
-      <FloatingNav />
-      <AudioPlayer src={wedding.audio} autoStart={opened} />
-    </motion.div>
+      {opened ? (
+        <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.8 }}>
+          <main id="home">
+            <Opening guestName={guestName} />
+            <Couple />
+            <SaveTheDate />
+            <Events />
+            <Story />
+            <Gallery />
+            <Gift />
+            <Closing />
+          </main>
+
+          <FloatingNav />
+        </motion.div>
+      ) : null}
+
+      <AudioPlayer src={wedding.audio} autoStart={false} showButton={opened} />
+    </>
   )
 }

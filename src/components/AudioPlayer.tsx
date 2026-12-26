@@ -2,10 +2,15 @@ import { motion } from 'framer-motion'
 import { useEffect, useRef, useState } from 'react'
 import { MusicIcon, MusicOffIcon } from './icons'
 
-export function AudioPlayer({ src, autoStart }: { src: string; autoStart: boolean }) {
+export function AudioPlayer({ src, autoStart, showButton = true }: { src: string; autoStart: boolean; showButton?: boolean }) {
   const audioRef = useRef<HTMLAudioElement>(null)
   const [playing, setPlaying] = useState(false)
   const [available, setAvailable] = useState(true)
+
+  useEffect(() => {
+    const audio = audioRef.current
+    if (audio) audio.volume = 0.45
+  }, [])
 
   useEffect(() => {
     if (!autoStart) return
@@ -26,8 +31,6 @@ export function AudioPlayer({ src, autoStart }: { src: string; autoStart: boolea
     }
   }
 
-  if (!available) return null
-
   return (
     <>
       <audio
@@ -39,7 +42,8 @@ export function AudioPlayer({ src, autoStart }: { src: string; autoStart: boolea
         onPause={() => setPlaying(false)}
         onError={() => setAvailable(false)}
       />
-      <motion.button
+      {available && showButton ? (
+        <motion.button
         type="button"
         initial={{ opacity: 0, scale: 0.8 }}
         animate={{ opacity: 1, scale: 1 }}
@@ -54,6 +58,7 @@ export function AudioPlayer({ src, autoStart }: { src: string; autoStart: boolea
           <MusicOffIcon className="h-4 w-4 opacity-70" />
         )}
       </motion.button>
+      ) : null}
     </>
   )
 }
