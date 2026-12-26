@@ -75,16 +75,18 @@ export function Gift() {
         ))}
       </div>
 
-      <Reveal delay={0.15} className="mt-4">
-        <div className="flex items-start gap-4 border border-ink/20 bg-cream p-5">
-          <MapPinIcon className="mt-1 h-5 w-5 shrink-0 text-gold" />
-          <div>
-            <p className="eyebrow text-gold">{gift.address.label}</p>
-            <p className="mt-2 font-serif text-xl">{gift.address.name}</p>
-            <p className="mt-1 text-sm leading-relaxed text-ink/90">{gift.address.detail}</p>
+      {gift.address.detail && (
+        <Reveal delay={0.15} className="mt-4">
+          <div className="flex items-start gap-4 border border-ink/20 bg-cream p-5">
+            <MapPinIcon className="mt-1 h-5 w-5 shrink-0 text-gold" />
+            <div>
+              <p className="eyebrow text-gold">{gift.address.label}</p>
+              <p className="mt-2 font-serif text-xl">{gift.address.name}</p>
+              <p className="mt-1 text-sm leading-relaxed text-ink/90">{gift.address.detail}</p>
+            </div>
           </div>
-        </div>
-      </Reveal>
+        </Reveal>
+      )}
     </Section>
   )
 }

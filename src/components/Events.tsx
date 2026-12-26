@@ -3,6 +3,21 @@ import { downloadIcs, googleCalendarUrl } from '../lib/calendar'
 import { CalendarIcon, ClockIcon, DownloadIcon, MapPinIcon } from './icons'
 import { Reveal, Section, SectionTitle } from './Section'
 
+function MapEmbed({ src }: { src: string }) {
+  return (
+    <div className="relative aspect-[16/10] overflow-hidden border border-ink/20">
+      <iframe
+        title="Lokasi acara"
+        src={src}
+        loading="lazy"
+        referrerPolicy="no-referrer-when-downgrade"
+        className="absolute inset-0 h-full w-full grayscale-[0.35]"
+        style={{ border: 0 }}
+      />
+    </div>
+  )
+}
+
 function EventCard({ event, index }: { event: WeddingEvent; index: number }) {
   const couple = `${wedding.groom.shortName} & ${wedding.bride.shortName}`
 
@@ -31,15 +46,17 @@ function EventCard({ event, index }: { event: WeddingEvent; index: number }) {
         </div>
 
         <div className="mt-6 flex flex-wrap gap-2">
-          <a
-            href={event.mapsUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-moss px-4 py-2.5 text-[0.62rem] uppercase tracking-[0.18em] text-cream transition-colors hover:bg-moss-dark"
-          >
-            <MapPinIcon className="h-3.5 w-3.5" />
-            Lihat Lokasi
-          </a>
+          {event.mapsUrl && (
+            <a
+              href={event.mapsUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-moss px-4 py-2.5 text-[0.62rem] uppercase tracking-[0.18em] text-cream transition-colors hover:bg-moss-dark"
+            >
+              <MapPinIcon className="h-3.5 w-3.5" />
+              Lihat Lokasi
+            </a>
+          )}
           <a
             href={googleCalendarUrl(event, couple)}
             target="_blank"
@@ -64,6 +81,7 @@ function EventCard({ event, index }: { event: WeddingEvent; index: number }) {
 }
 
 export function Events() {
+  const lastEvent = wedding.events[wedding.events.length - 1]
   return (
     <Section id="events" tone="cream">
       <SectionTitle
@@ -78,17 +96,11 @@ export function Events() {
         ))}
       </div>
 
-      <Reveal delay={0.15} className="mt-6">
-        <div className="overflow-hidden border border-ink/20">
-          <iframe
-            title="Lokasi acara"
-            src={wedding.events[wedding.events.length - 1].mapsEmbedUrl}
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-            className="h-56 w-full grayscale-[0.35] sm:h-64"
-          />
-        </div>
-      </Reveal>
+      {lastEvent.mapsEmbedUrl && (
+        <Reveal delay={0.15} className="mt-6">
+          <MapEmbed src={lastEvent.mapsEmbedUrl} />
+        </Reveal>
+      )}
     </Section>
   )
 }

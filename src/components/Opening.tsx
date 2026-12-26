@@ -1,7 +1,9 @@
 import { wedding } from '../data/wedding'
+import { useInviteMode } from '../hooks/useInviteMode'
 import { Ornament, Section } from './Section'
 
 export function Opening({ guestName }: { guestName: string }) {
+  const mode = useInviteMode()
   return (
     <Section id="opening" tone="cream" className="overflow-hidden">
       <div className="pointer-events-none absolute -top-24 left-1/2 h-64 w-64 -translate-x-1/2 rounded-full bg-gold/10 blur-3xl" />
@@ -19,8 +21,17 @@ export function Opening({ guestName }: { guestName: string }) {
           <p className="eyebrow text-ink/85">Kepada</p>
           <p className="mt-2 font-serif text-2xl leading-snug text-ink">{guestName}</p>
           <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-ink/90">
-            Kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan berbagi kebahagiaan di hari
-            pernikahan kami.
+            {mode === 'invite' ? (
+              <>
+                <strong className="font-medium">Kami Mengundang</strong> Bapak/Ibu/Saudara/i untuk
+                hadir dan berbagi kebahagiaan di hari pernikahan kami.
+              </>
+            ) : (
+              <>
+                <strong className="font-medium">Kami Meminta Doa</strong> restu
+                Bapak/Ibu/Saudara/i untuk kelancaran dan keberkahan acara pernikahan kami.
+              </>
+            )}
           </p>
         </div>
       </div>

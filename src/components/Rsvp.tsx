@@ -29,7 +29,7 @@ const seedWishes: Wish[] = [
     attendance: 'hadir',
     guests: 4,
     message:
-      'Barakallahu lakuma wa baraka alaikuma wa jamaa bainakuma fii khair. Selamat menempuh hidup baru, Farras & Lily!',
+      'Barakallahu lakuma wa baraka alaikuma wa jamaa bainakuma fii khair. Selamat menempuh hidup baru, Farras & April!',
     createdAt: new Date(Date.now() - 86_400_000 * 2).toISOString(),
   },
   {

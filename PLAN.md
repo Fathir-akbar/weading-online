@@ -17,6 +17,17 @@ Semua konten undangan ada di `src/data/wedding.ts` (kecuali metadata di `index.h
 - [ ] RSVP tersambung ke database
 - [ ] Domain + `og:image` absolut
 
+## Data dari client (sudah diisi, 25 Des 2026)
+
+- Mempelai: Farras (Bapak Herman, Ibu Samsuarni, IG @afarras27) & April (Bapak Purwanto, Ibu Herdiana, IG @apriliapurwanto)
+- Nama "Lily" diganti jadi **April**; hashtag jadi `#FarrasApril` (perlu konfirmasi)
+- Akad: 09.00–11.00 WIB, Rumah Mempelai Wanita (alamat & peta belum ada)
+- Intimate Wedding Lunch: 13.30–16.30 WIB, Room VIP Gaharu, Rumah Kayu, Jl. Arif Rahman Hakim No. 45, Jagabaya III
+- Cerita: 2019, 2020, 2021, 2023, 2026, 2027 (sudah asli)
+- Tanda kasih: BCA 2940950832 a.n. Aprilia Purwanto; alamat kado dihapus sampai ada data
+- Parameter `?bb=ud` → "Kami Mengundang"; `?bb=` lain/kosong → "Kami Meminta Doa"
+- Masih kurang: alamat & peta akad, alamat kirim kado, musik, gelar/nama lengkap, RSVP database, domain/og:image
+
 ## Checklist data dari om (isi di `src/data/wedding.ts`)
 
 - [ ] Nama lengkap Farras (+ gelar) → `groom.fullName`

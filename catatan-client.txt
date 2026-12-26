@@ -1,0 +1,54 @@
+Status data undangan Farras & April
+Update terakhir: 25 Desember 2026
+
+SUDAH DIISI (dari data client)
+
+1. Data mempelai
+- Farras
+  - Bapak: Herman
+  - Ibu: Samsuarni
+  - Instagram: https://www.instagram.com/afarras27
+- April
+  - Bapak: Purwanto
+  - Ibu: Herdiana
+  - Instagram: https://www.instagram.com/apriliapurwanto
+- Nama "Lily" di undangan sudah diganti jadi "April".
+
+2. Tanggal dan acara
+- Tanggal utama: 31 Januari 2027 (Minggu), jam 09.00 WIB — sudah oke.
+- Akad: 09.00–11.00 WIB, Rumah Mempelai Wanita.
+- Intimate Wedding Lunch: 13.30–16.30 WIB, Room VIP Gaharu, Rumah Kayu,
+  Jl. Arif Rahman Hakim No. 45, Jagabaya III.
+
+3. Cerita perjalanan (sudah asli)
+- 2019 — Sebuah Pertemuan
+- 2020 — Mulai Dekat
+- 2021 — Awal Kisah Kita
+- 2023 — Tumbuh Bersama
+- 2026 — Satu Langkah Lebih Dekat
+- 2027 — Selamanya Dimulai
+
+4. Tanda kasih
+- Rekening BCA: 2940950832, a.n. Aprilia Purwanto.
+- Rekening Mandiri contoh sudah dihapus.
+
+5. Parameter ?bb=
+- ?bb=ud → "Kami Mengundang"
+- selain ud / tanpa bb → "Kami Meminta Doa"
+
+MASIH PERLU DIKONFIRMASI / DILENGKAPI
+
+- Gelar / nama lengkap resmi Farras dan April (sekarang hanya nama panggilan).
+- Alamat lengkap rumah mempelai wanita untuk akad + link/pin Google Maps.
+- Alamat lengkap kirim kado (kartu "Kirim Kado" disembunyikan sementara).
+- Link/pin Google Maps lokasi Intimate Wedding Lunch (sementara pakai alamat teks).
+- Hashtag: diubah jadi #FarrasApril, mohon konfirmasi.
+- Ayat pembuka QS. Ar-Rum: 21 — tetap atau ganti.
+- Musik latar: belum ada file lagunya.
+- Ucapan di halaman RSVP: masih ada 3 ucapan contoh, akan dihapus.
+- RSVP: masih tersimpan di HP tamu. Pengantin tidak bisa melihat datanya.
+  Perlu layanan tambahan (Supabase / Google Sheets) kalau mau data masuk ke pengantin.
+- Foto preview link WhatsApp: masih gambar contoh, ganti setelah website punya domain final.
+
+CATATAN FOTO
+- Foto prewedding (pengantin, galeri, penutup) sudah terpasang dan asli.
