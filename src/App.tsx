@@ -9,7 +9,6 @@ import { FloatingNav } from './components/FloatingNav'
 import { Gallery } from './components/Gallery'
 import { Gift } from './components/Gift'
 import { Opening } from './components/Opening'
-import { Rsvp } from './components/Rsvp'
 import { SaveTheDate } from './components/SaveTheDate'
 import { Story } from './components/Story'
 import { wedding } from './data/wedding'
@@ -45,7 +44,6 @@ export default function App() {
         <Story />
         <Gallery />
         <Gift />
-        <Rsvp />
         <Closing />
       </main>
 

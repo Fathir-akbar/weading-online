@@ -5,7 +5,6 @@ import {
   GiftIcon,
   HeartIcon,
   HomeIcon,
-  SendIcon,
 } from './icons'
 
 const items = [
@@ -14,7 +13,6 @@ const items = [
   { href: '#events', label: 'Acara', Icon: CalendarIcon },
   { href: '#gallery', label: 'Galeri', Icon: CameraIcon },
   { href: '#gift', label: 'Hadiah', Icon: GiftIcon },
-  { href: '#rsvp', label: 'RSVP', Icon: SendIcon },
 ]
 
 export function FloatingNav() {

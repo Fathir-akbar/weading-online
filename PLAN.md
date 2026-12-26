@@ -69,9 +69,8 @@ Spasi boleh pakai `+` (`?to=April+%26+Partner`), sudah didukung.
 
 ## RSVP & ucapan
 
-Sekarang disimpan di `localStorage` (`wedding:wishes:v1`) — hanya terlihat di perangkat tamu.
-Untuk produksi: ganti `loadWishes`/`submit` di `src/components/Rsvp.tsx` dengan API
-(Supabase atau Google Sheets via Apps Script).
+Dihapus atas permintaan client (26 Des 2026): bagian "Konfirmasi & Ucapan" dan dinding "Ucapan & Doa"
+beserta menu RSVP di navigasi bawah sudah tidak ada.
 
 ## Deploy
 
