@@ -10,6 +10,7 @@ function Person({
   instagram,
   photo,
   photoPosition = '50% 50%',
+  photoScale = 1,
   delay,
 }: {
   order: string
@@ -19,6 +20,7 @@ function Person({
   instagram: string
   photo: string
   photoPosition?: string
+  photoScale?: number
   delay: number
 }) {
   return (
@@ -30,7 +32,7 @@ function Person({
             src={photo}
             alt={fullName}
             loading="lazy"
-            style={{ objectPosition: photoPosition }}
+            style={{ objectPosition: photoPosition, transform: `scale(${photoScale})` }}
             className="photo-tone h-full w-full object-cover transition-transform duration-700 hover:scale-105"
           />
         </div>
@@ -75,6 +77,7 @@ export function Couple() {
           instagram={groom.instagram}
           photo={groom.photo}
           photoPosition="50% 50%"
+          photoScale={1.15}
           delay={0}
         />
         <Person
