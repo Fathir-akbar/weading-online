@@ -74,7 +74,7 @@ export function Couple() {
           mother={groom.mother}
           instagram={groom.instagram}
           photo={groom.photo}
-          photoPosition="50% 15%"
+          photoPosition="50% 50%"
           delay={0}
         />
         <Person
