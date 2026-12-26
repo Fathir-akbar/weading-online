@@ -17,7 +17,7 @@ export function Closing() {
         className="photo-tone absolute inset-0 h-full w-full object-cover opacity-70"
       />
       <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/55 to-black/85" />
-      <FloralMotif className="text-cream opacity-[0.06]" />
+      <FloralMotif className="text-cream opacity-[0.7]" />
 
       <div className="relative z-10 mx-auto max-w-lg pb-16">
         <Ornament light />

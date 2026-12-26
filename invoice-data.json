@@ -1,0 +1,16 @@
+{
+  "nomor_invoice": "`INV-2027-001",
+  "tanggal": "12/27/2027",
+  "nama_klien": "farras",
+  "kontak_klien": "0877-6311-0667",
+  "item": [
+    {
+      "deskripsi": "buat wedding website",
+      "jumlah": 1,
+      "harga_satuan": 300000
+    }
+  ],
+  "diskon": 0,
+  "pajak": 0,
+  "catatan": "terima kasih telah menggunakan jasa kami",
+}

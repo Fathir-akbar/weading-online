@@ -48,7 +48,7 @@ export function Section({
 
   return (
     <section id={id} className={`relative overflow-hidden px-6 py-20 sm:py-28 ${tones[tone]} ${className}`}>
-      <FloralMotif className="text-gold opacity-[0.07]" />
+      <FloralMotif className="text-gold opacity-[0.7]" />
       <div className="relative z-10 mx-auto w-full max-w-3xl">{children}</div>
     </section>
   )
