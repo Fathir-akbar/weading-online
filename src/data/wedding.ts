@@ -132,8 +132,8 @@ export const wedding = {
       mapsUrl: 'https://maps.app.goo.gl/z1byecur4apSQ1RU7',
     },
   },
-    // Musik latar dari folder public/music.
-  audio: '/music/Kembang%20Perawan%20-%20Instrumental%20Version_spotdown.org.mp3',
+    // Musik latar dari folder public/music (versi dengan vokal/lirik).
+  audio: '/music/Kembang%20Perawan_spotdown.org.mp3',
   credit: 'Made with love',
 }
 
