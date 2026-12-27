@@ -45,36 +45,38 @@ function EventCard({ event, index }: { event: WeddingEvent; index: number }) {
           </p>
         </div>
 
-        <div className="mt-6 flex flex-wrap gap-2">
-          {event.mapsUrl && (
+        {event.id !== 'akad' && (
+          <div className="mt-6 flex flex-wrap gap-2">
+            {event.mapsUrl && (
+              <a
+                href={event.mapsUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-moss px-4 py-2.5 text-[0.62rem] uppercase tracking-[0.18em] text-cream transition-colors hover:bg-moss-dark"
+              >
+                <MapPinIcon className="h-3.5 w-3.5" />
+                Lihat Lokasi
+              </a>
+            )}
             <a
-              href={event.mapsUrl}
+              href={googleCalendarUrl(event, couple)}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-moss px-4 py-2.5 text-[0.62rem] uppercase tracking-[0.18em] text-cream transition-colors hover:bg-moss-dark"
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-ink/40 px-4 py-2.5 text-[0.62rem] uppercase tracking-[0.18em] text-ink/90 transition-colors hover:border-moss hover:text-moss"
             >
-              <MapPinIcon className="h-3.5 w-3.5" />
-              Lihat Lokasi
+              <CalendarIcon className="h-3.5 w-3.5" />
+              Simpan
             </a>
-          )}
-          <a
-            href={googleCalendarUrl(event, couple)}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center justify-center gap-2 rounded-full border border-ink/40 px-4 py-2.5 text-[0.62rem] uppercase tracking-[0.18em] text-ink/90 transition-colors hover:border-moss hover:text-moss"
-          >
-            <CalendarIcon className="h-3.5 w-3.5" />
-            Simpan
-          </a>
-          <button
-            type="button"
-            onClick={() => downloadIcs(event, couple)}
-            aria-label={`Unduh ${event.name} ke kalender`}
-            className="inline-flex items-center justify-center rounded-full border border-ink/40 px-3 py-2.5 text-ink/90 transition-colors hover:border-moss hover:text-moss"
-          >
-            <DownloadIcon className="h-3.5 w-3.5" />
-          </button>
-        </div>
+            <button
+              type="button"
+              onClick={() => downloadIcs(event, couple)}
+              aria-label={`Unduh ${event.name} ke kalender`}
+              className="inline-flex items-center justify-center rounded-full border border-ink/40 px-3 py-2.5 text-ink/90 transition-colors hover:border-moss hover:text-moss"
+            >
+              <DownloadIcon className="h-3.5 w-3.5" />
+            </button>
+          </div>
+        )}
       </article>
     </Reveal>
   )

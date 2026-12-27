@@ -10,7 +10,7 @@ function Person({
   instagram,
   photo,
   photoPosition = '50% 50%',
-  photoScale = 1,
+  photoScale = 1.3,
   delay,
 }: {
   order: string
@@ -77,7 +77,7 @@ export function Couple() {
           instagram={groom.instagram}
           photo={groom.photo}
           photoPosition="50% 50%"
-          photoScale={1.15}
+          photoScale={1.6}
           delay={0}
         />
         <Person
@@ -87,6 +87,7 @@ export function Couple() {
           mother={bride.mother}
           instagram={bride.instagram}
           photo={bride.photo}
+          photoScale={1.5}
           delay={0.12}
         />
       </div>

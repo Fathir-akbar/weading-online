@@ -105,14 +105,14 @@ export const wedding = {
     },
   ],
   gallery: [
-    '/images/gallery-1.jpg',
-    '/images/gallery-2.jpg',
-    '/images/gallery-3.jpg',
-    '/images/gallery-4.jpg',
-    '/images/gallery-5.jpg',
-    '/images/gallery-6.jpg',
-    '/images/gallery-7.jpg',
-    '/images/gallery-8.jpg',
+    '/images/momen-1.jpg',
+    '/images/momen-2.jpg',
+    '/images/momen-3.jpg',
+    '/images/momen-4.jpg',
+    '/images/momen-5.jpg',
+    '/images/momen-6.jpg',
+    '/images/momen-7.jpg',
+    '/images/momen-8.jpg',
   ],
   gift: {
     note: 'Doa dan kehadiran Bapak/Ibu/Saudara/i adalah hadiah terindah bagi kami. Namun apabila ingin memberi tanda kasih, dapat disalurkan melalui:',
@@ -133,7 +133,7 @@ export const wedding = {
     },
   },
     // Musik latar dari folder public/music.
-  audio: '/music/Kembang%20Perawan_spotdown.org.mp3',
+  audio: '/music/Kembang%20Perawan%20-%20Instrumental%20Version_spotdown.org.mp3',
   credit: 'Made with love',
 }
 
