@@ -4,19 +4,6 @@ import { wedding } from '../data/wedding'
 import { CloseIcon } from './icons'
 import { Reveal, Section, SectionTitle } from './Section'
 
-// Pola mozaik: setiap 8 foto mengisi penuh 2 kolom (HP) dan 4 kolom (layar lebar).
-// HP: lebar, tinggi, kotak, kotak, kotak, kotak, lebar, lebar.
-// Lebar: besar (2x2), tinggi, kotak, kotak, lebar, tinggi, lebar, tinggi.
-const spans = [
-  'col-span-2 sm:row-span-2',
-  'row-span-2',
-  '',
-  '',
-  'sm:col-span-2',
-  'sm:row-span-2',
-  'col-span-2',
-  'col-span-2 sm:col-span-1 sm:row-span-2',
-]
 
 export function Gallery() {
   const [active, setActive] = useState<number | null>(null)
@@ -25,13 +12,13 @@ export function Gallery() {
     <Section id="gallery" tone="cream">
       <SectionTitle eyebrow="Gallery" title="Momen Kami" subtitle="Beberapa potret perjalanan yang kami simpan baik-baik." />
 
-      <div className="mt-12 grid grid-flow-row-dense auto-rows-[8rem] grid-cols-2 gap-1.5 sm:auto-rows-[10rem] sm:grid-cols-4 sm:gap-2">
+      <div className="mt-12 grid grid-cols-2 gap-1.5 sm:grid-cols-4 sm:gap-2">
         {wedding.gallery.map((src, index) => (
           <Reveal
             key={src}
             delay={(index % 4) * 0.05}
             y={16}
-            className={`${spans[index % spans.length]} h-full`}
+            className="aspect-square"
           >
             <button
               type="button"
