@@ -77,7 +77,7 @@ export function Couple() {
           instagram={groom.instagram}
           photo={groom.photo}
           photoPosition="50% 50%"
-          photoScale={1.6}
+          photoScale={1.7}
           delay={0}
         />
         <Person
